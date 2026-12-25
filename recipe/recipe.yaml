@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.1.1"
+  version: "4.1.2"
 
 package:
   name: cloup
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cloup/cloup-${{ version }}.tar.gz
-  sha256: 2e498b1b0e6fcb9bada23ee321146d5388077ecd08eab0b4e63420accb4ea905
+  sha256: 2b92b9d22e023e815a2ceac6bb54a035b704d4cabd5e23333127c30a4659fe1f
 
 build:
   number: 0
